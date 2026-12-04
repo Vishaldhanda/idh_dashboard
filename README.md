@@ -14,8 +14,3 @@ Simulated live feed tab: synthetic patients (built from dataset profiles) arrive
 Presenting tips: pick a patient, press Play (or Step), then open "Model performance" and "What-if".
 Research prototype - not a medical device. Replays historical data; no hardware is connected.
 
-## Deploy on Streamlit Community Cloud
-1. Push this folder's contents to a GitHub repo (repo root = this folder).
-2. share.streamlit.io -> New app -> pick the repo, main file `app.py` -> Deploy.
-3. First launch trains both models automatically (about 1-2 minutes); later launches reuse them.
-Do not put real patient data in a public repo.
